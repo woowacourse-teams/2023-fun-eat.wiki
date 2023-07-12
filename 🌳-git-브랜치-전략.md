@@ -4,7 +4,7 @@
 브랜치 이름 | 브랜치 역할 | 브랜치 규칙
 -- | -- | --
 main | 배포 브랜치 | 이 브랜치에 올라오는 코드는 정상 작동해야 된다.
-develop | 개발 브랜치 | main 브랜치에서 파생된 브랜치. rebase merge
+develop | 개발 브랜치 | main 브랜치에서 파생된 브랜치. merge commit
 feature | 기능 개발 브랜치 | develop 브랜치에서 파생되어 기능 개발을 하는 브랜치. squash merge
 fix | 기능 수정 브랜치 | develop 브랜치에서 파생되어 기능 수정을 하는 브랜치. squash merge
 hotfix | 버그 수정 브랜치 | main 브랜치에서 파생되어 급한 버그를 고치는 브랜치

@@ -3,6 +3,7 @@
 - [🚀 우리 사용 설명서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%9A%80-%EC%9A%B0%EB%A6%AC-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C)
 - [❤️‍🔥 팀문화](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%E2%9D%A4%EF%B8%8F%E2%80%8D%F0%9F%94%A5-%ED%8C%80%EB%AC%B8%ED%99%94)
 - [📝 기능 명세서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%93%9D-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [🌳 git 브랜치 전략](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%8C%B3-git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 ## 🔑 프론트엔드
 - [📚 프론트엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%93%9A-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)

@@ -5,8 +5,17 @@
 - [📝 기능 명세서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%93%9D-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [🌳 git 브랜치 전략](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%8C%B3-git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
+## 🔐 공통
+
+- [2023‐07‐12 Git issue close 문제](https://github.com/woowacourse-teams/2023-fun-eat/wiki/2023%E2%80%9007%E2%80%9012-Git-issue-close-%EB%AC%B8%EC%A0%9C)
+
 ## 🔑 프론트엔드
 - [📚 프론트엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%93%9A-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 
 ## 🔒 백엔드
 - [📚 백엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/📚-백엔드-개발-문서)
+
+## 📝 회의록
+
+- [[2023‐07‐18] 1차 정기 회의](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B2023%E2%80%9007%E2%80%9018%5D-1%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)
+- [[2023‐07‐25] 2차 정기 회의](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B2023%E2%80%9007%E2%80%9025%5D-2%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)

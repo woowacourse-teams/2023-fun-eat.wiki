@@ -1,6 +1,8 @@
 우선 infra 서버에 접속한다.
 
-`ssh -i {pem키} ubuntu@{infra서버 ip}`
+```
+ssh -i {pem키} ubuntu@{infra서버 ip}
+```
 
 > 가끔 WARNING: UNPROTECTED PRIVATE KEY FILE! 이라는 에러가 뜨는데
 `chmod 600 {pem키}`를 통해 pem키 파일의 권한을 바꿔주면 된다.
@@ -25,19 +27,24 @@ swap memory를 할당 하는 것은 하드디스크를 이용하기 때문에
 
 하드디스크의 용량을 확인했다면, 그 중 얼마를 swap 메모리로 사용할지 정하고 아래 명령어를 입력한다.
 
-`sudo fallocate -l {N}G /swapfile`
+```
+sudo fallocate -l {N}G /swapfile
+```
 
 N에 본인이 생성할 swap 메모리를 지정한다.
 
 (펀잇팀은 일단 2G만큼을 swap 메모리로 사용하기로 했다)
 
-`chmod 600 /swapfile`
+```
+chmod 600 /swapfile
+```
 
 만들어진 swapfile에 대한 권한을 수정한다.
 
-`sudo mkswap /swapfile`
-
-`sudo swapon /swapfile`
+```
+sudo mkswap /swapfile
+sudo swapon /swapfile
+```
 
 생성된 swapfile을 이용하여 swap 메모리를 활성화시킨다.
 
@@ -175,5 +182,6 @@ jenkins관리 > script console에 들어가서 time zone 설정
 jenkins관리 > tools > gradle installation에 들어가서 gradle 설정
 
 <img width="758" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/a02c3028-16d6-4b8a-8a03-1c5118a18676">
+
 
 > 이 글은 펀잇팀 오잉이 작성했습니다

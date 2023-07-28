@@ -35,7 +35,7 @@ jenkins의 파이프라인을 간단하게 설명하자면 다음과 같다.
   - BE : jar
 5) Deploy
 - build된 파일을 develop 서버에 전송
-- develop서버의 deploy.sh 파일 실행
+- develop서버의 deploy.sh 파일 실행시켜 자동 배포
 
 ## 5. deploy
 develop 서버는 앞단에 웹서버인 nginx가 존재한다.

@@ -23,13 +23,13 @@ jenkins가 webhook을 받으면 바로 ci/cd 파이프라인이 실행된다.
 
 jenkins의 파이프라인을 간단하게 설명하자면 다음과 같다.
 
-1) Set Variable : slack 메시지 관련 초기 세팅
-2) Git Clone : develop 브랜치에서 git clone
-3) DB Setting : DB관련 정보(url, username, password 등) 세팅
-4) Build : 실행가능한 파일로 build
+1️⃣ Set Variable : slack 메시지 관련 초기 세팅
+2️⃣ Git Clone : develop 브랜치에서 git clone
+3️⃣ DB Setting : DB관련 정보(url, username, password 등) 세팅
+4️⃣ Build : 실행가능한 파일로 build
   - FE : js, html등의 정적파일
   - BE : jar
-5) Deploy
+5️⃣ Deploy
 - build된 파일을 develop 서버에 전송
 - develop서버의 deploy.sh 파일 실행시켜 자동 배포
 

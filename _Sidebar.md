@@ -15,7 +15,6 @@
 ## 🔒 백엔드
 - [📚 백엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/📚-백엔드-개발-문서)
 - [intellij에서 private DB 연결하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/IntelliJ%EC%97%90%EC%84%9C-Private-DB-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
-- [CI/CD 0. 전체 infra 구조](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BCI-CD%5D-0.-%EC%A0%84%EC%B2%B4-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0)
 - [CI/CD 1. infra 서버 세팅](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BCI-CD%5D-1.-infra-%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85)
 
 ## 📝 회의록

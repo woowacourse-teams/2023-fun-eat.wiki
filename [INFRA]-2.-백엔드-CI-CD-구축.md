@@ -93,6 +93,7 @@ clone한 프로젝트의 `backend` 디렉터리로 이동 후 프로젝트를 �
 여기까지 하면 CI 구축은 끝이난다 👏
 
 마지막 스테이지인 Deploy를 위해서는 몇가지 설정이 필요하다 ⚠️
+
 설정 후에 다시 Deploy 스테이지를 살펴보도록 하겠다.
 
 # 3. AWS 접속 설정
@@ -134,7 +135,7 @@ infra서버(Jenkins)에서 develop서버로 접속하기 위해서도 `pem 키`�
 - private key : `cat {pem키}`를 통해 나오는 값을 BEGIN~END까지 모두 입력
 
 
-# 4. 배포
+# 4. Deploy
 다시 script로 돌아와 Deploy 스테이지를 살펴보자.
 
 - Deploy
@@ -181,3 +182,54 @@ fi
 chmod +x ./funeat/funeat-0.0.1-SNAPSHOT.jar
 nohup java -jar ./funeat/funeat-0.0.1-SNAPSHOT.jar >> application.log 2> /dev/null &
 ```
+
+여기까지 하면 CD도 완료!! 👏
+
+# 5. Github Webhook 연동
+
+Jenkins를 이용한 CI/CD pipeline 만들기는 끝이 났다!
+
+하지만 지금 상태에서는 사용자가 직접 jenkins 웹에 접속하여 `지금 빌드`를 눌러야만 해당 pipeline이 실행된다..
+
+이제 정말 **_마지막으로_**
+
+Github의 `Webhook` 기능을 이용하여 develop branch에 뭔가가 merge되었을 때 자동으로 pipeline이 실행되도록 설정해보자.
+
+### 1) Github에서 webhook 만들기
+
+☁️ 프로젝트 repository → Settings → Webhooks
+
+<img width="646" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/5d9fff9b-70a2-44f0-aec1-5745a277f0ef">
+
+`Add Webhook`을 클릭한다.
+
+<img width="1147" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/15b8efcf-c69e-44a5-bf96-ccaf0e0b54d0">
+
+- Payload URL : `https://{젠킨스 url}/github-webhook/`
+- Content type : `application/json`
+
+또한 Which events would you like to trigger this webhook?는
+
+펀잇의 경우 develop브랜치에 push(merge)되었을 경우에만 pipeline을 발동시킬 것이기 때문에
+
+`Just the push event`로 설정했다.
+
+### 2) Jenkins에 Git hook 설정
+
+☁️ Configuration → General → Build Triggers
+
+<img width="681" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/802f44c5-f00e-4d23-a17b-48edfa59b9a5">
+
+`GitHub hook trigger for GITScm polling`을 체크한다.
+
+해당 옵션을 통해 github에서 webhook이 왔을 때 자동으로 pipeline이 실행된다.
+
+
+
+# 6. End
+결과물은 다음과 같다!
+<img width="843" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/d787664e-8108-4b8a-9c8a-563ade273e4e">
+
+> 이 글은 펀잇팀 오잉이 작성하였습니다.
+
+

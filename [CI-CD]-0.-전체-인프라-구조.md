@@ -39,7 +39,17 @@ jenkins의 파이프라인을 간단하게 설명하자면 다음과 같다.
 
 ## 5. deploy
 develop 서버는 앞단에 웹서버인 nginx가 존재한다.
+
 nginx는 들어온 요청을 분석해서 index.html 파일을 보여주거나(FE의 화면), 스프링의 톰캣 서버로 요청을 보내준다.
+
+## 6. slack 알림
+<img width="393" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/f1f154af-dc87-4038-9c48-3385e53d0931">
+
+사용자는 slack을 통해 cicd 진행상황에 대한 알림을 받을 수 있다.
+
+jenkins의 파이프라인이 실행된 순간과 배포가 완료된 순간에 알림이 온다.
+
+만약 중간에 실패했을 경우에는 어떤 단계에서 실패했는지도 알 수 있다.
 
 > 이 글은 펀잇팀 오잉이 작성했습니다.
 

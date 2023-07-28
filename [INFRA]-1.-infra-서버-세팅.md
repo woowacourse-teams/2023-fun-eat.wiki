@@ -2,7 +2,7 @@
 # 0. intro
 <img width="376" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/780850e7-5262-4dd4-813e-05a4cf71e8c5">
 
-이러한 구조의 infra 서버를 구축할 것이다.
+본격적인 cicd 구축에 앞서 이러한 구조의 infra 서버를 세팅한다.
 
 먼저 infra 서버에 접속한다.
 

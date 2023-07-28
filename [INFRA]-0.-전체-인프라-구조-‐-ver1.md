@@ -1,6 +1,5 @@
 2차 데모데이 요구사항에 따른 펀잇팀의 초기 인프라 구조는 다음과 같다.
 
-# 전체 구조
 <img width="1118" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/8c30150b-ec8a-476a-b15f-df434b90932d">
 
 

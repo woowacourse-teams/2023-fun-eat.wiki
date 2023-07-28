@@ -227,7 +227,11 @@ Github의 `Webhook` 기능을 이용하여 develop branch에 뭔가가 merge되�
 
 
 # 6. End
-결과물은 다음과 같다!
+
+이제 펀잇팀의 작업은 pr이 merge될 때마다 테스트, 빌드를 거쳐 배포까지 자동으로 진행된다 😋
+
+또한 jenkins 웹에 접속하여 밑의 이미지처럼 한눈에 pipeline 진행상황을 확인할 수 있다!
+
 <img width="843" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/d787664e-8108-4b8a-9c8a-563ade273e4e">
 
 > 이 글은 펀잇팀 오잉이 작성하였습니다.

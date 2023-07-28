@@ -14,7 +14,7 @@ issue에 대해 pr이 생성되면 github action을 통해 자동으로 전체 �
 
 코드리뷰를 마친 pr을 develop 브랜치에 merge하면
 
-github의 webhook이 infra서버에 있는 jenkins로 날라가 ci/cd 파이프라인이 실행된다.
+github의 webhook이 infra서버에 있는 jenkins로 날라가 ci/cd 파이프라인을 실행시킨다.
 
 ## 3. git clone & 4. build
 <img width="1056" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/aecd8c18-c043-463e-8a40-fed0fd7c76ea">

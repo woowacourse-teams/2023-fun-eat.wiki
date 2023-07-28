@@ -1,13 +1,6 @@
 2차 데모데이 요구사항에 따른 펀잇팀의 초기 인프라 구조는 다음과 같다.
 
-<img width="1118" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/8c30150b-ec8a-476a-b15f-df434b90932d">
-
-
-## 0. github action을 통한 자동 test
-<img width="488" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/c5e2ef74-834c-429c-8a4b-d7bf4a2d42be">
-
-issue에 대해 pr이 생성되면 github action을 통해 자동으로 전체 테스트가 실행된다.
-
+<img width="1111" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/8123d77f-f803-48e1-92a2-aecf9d923160">
 
 ## 1. develop 브랜치에 merge & 2. webhook
 

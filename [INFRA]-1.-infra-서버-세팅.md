@@ -6,7 +6,7 @@
 
 먼저 infra 서버에 접속한다.
 
-```
+```shell
 ssh -i {pem키} ubuntu@{infra서버 ip}
 ```
 
@@ -33,7 +33,7 @@ swap memory를 할당 하는 것은 하드디스크를 이용하기 때문에
 
 하드디스크의 용량을 확인했다면, 그 중 얼마를 swap 메모리로 사용할지 정하고 아래 명령어를 입력한다.
 
-```
+```shell
 sudo fallocate -l {N}G /swapfile
 ```
 
@@ -41,13 +41,13 @@ N에 본인이 생성할 swap 메모리를 지정한다.
 
 (펀잇팀은 일단 2G만큼을 swap 메모리로 사용하기로 했다)
 
-```
+```shell
 chmod 600 /swapfile
 ```
 
 만들어진 swapfile에 대한 권한을 수정한다.
 
-```
+```shell
 sudo mkswap /swapfile
 sudo swapon /swapfile
 ```
@@ -81,7 +81,7 @@ swap 메모리 설정 후의 메모리 상태
 
 먼저 `apt` package의 index를 최신으로 업데이트하고, `apt`가 HTTPS를 통해 패키지를 설치할 수 있도록 설정한다.
 
-```
+```shell
 $ sudo apt-get update
 $ sudo apt-get install \
    ca-certificates \
@@ -92,14 +92,14 @@ $ sudo apt-get install \
 
 Docker의 공식 GPG키를 추가한다.
 
-```
+```shell
 $ sudo mkdir -p /etc/apt/keyrings
 $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
 ```
 
 저장소를 설정해준다.
 
-```
+```shell
 $ echo \
  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
@@ -107,7 +107,7 @@ $ echo \
 
 마지막으로, Docker Engine을 설치하면 끝!
 
-```
+```shell
 $ sudo apt-get update
 $ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ```
@@ -149,7 +149,7 @@ $ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plug
 
 해당 키를 확인하기 위해서 infra 서버에 접속해 다음 명령어를 입력하자.
 
-```
+```shell
 $ sudo docker exec -it jenkins bash
 $ cat /var/jenkins_home/secrets/initialAdminPassword
 ```

@@ -18,6 +18,7 @@
 - [[INFRA 0] 전체 infra 구조 - ver1](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-0.-%EC%A0%84%EC%B2%B4-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0-%E2%80%90-ver1)
 - [[INFRA 1] infra 서버 세팅](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-1.-infra-%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85)
 - [[INFRA 2] 백엔드 CI/CD 구축](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-2.-%EB%B0%B1%EC%97%94%EB%93%9C-CI-CD-%EA%B5%AC%EC%B6%95)
+- [[INFRA 3] 백엔드 DB 연결](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-3.-Backend%EC%99%80-DB-%EC%97%B0%EA%B2%B0)
 
 ## 📝 회의록
 

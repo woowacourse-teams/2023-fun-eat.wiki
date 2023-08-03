@@ -1,5 +1,5 @@
 ## 0. Intro
-<img width="386" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/817bef31-428e-4a8b-b76a-634c621fec10">
+<img width="675" alt="image" src="https://github.com/woowacourse-teams/2023-fun-eat/assets/91522259/b538eacc-9da7-4877-bb2d-5c268fbe1cc6">
 
 이제 DEV 서버와 DB 서버를 연결하도록 하자.
 
@@ -154,6 +154,23 @@ pipeline {
 > 펀잇은 /var/jenkins_home/workspace/funeat-dev/backend이다! (git에서 backend폴더 내에 소스코드가 위치)
 
 ## 4. DB 연결
+
+외부서버(DEV서버)에서 DB서버로 접속해야하기 때문에
+
+DB서버에서 외부 서버로부터의 접속을 허용하는 설정을 해줘야 한다!
+
+`cd /etc/mysql/mysql.conf.d`
+
+`vi mysqld.cnf`
+
+해당 파일에서 bind-address 값을 0.0.0.0 으로 수정한 후 `wq!`로 저장한다.
+
+`service mysql restart`
+
+mysql 서버를 재시작하면 끝!!
+
+
+> 이 글은 펀잇팀 오잉이 작성하였습니다.
 
 
 

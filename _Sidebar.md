@@ -13,6 +13,7 @@
 - [📚 프론트엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%93%9A-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 - [[웹 접근성] a tag와 button의 차이는 무엇일까?](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B%EC%9B%B9-%EC%A0%91%EA%B7%BC%EC%84%B1%5D-a-tag%EC%99%80-button%EC%9D%98-%EC%B0%A8%EC%9D%B4%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%BC%EA%B9%8C%3F)
 - [multipart](https://github.com/woowacourse-teams/2023-fun-eat/wiki/multipart)
+- [[최적화] SvgSprite 컴포넌트 사용하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B%EC%B5%9C%EC%A0%81%ED%99%94%5D-SvgSprite-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 ## 🔒 백엔드
 - [📚 백엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/📚-백엔드-개발-문서)

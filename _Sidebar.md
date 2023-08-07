@@ -22,6 +22,7 @@
 - [[INFRA 1] infra 서버 세팅](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-1.-infra-%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85)
 - [[INFRA 2] 백엔드 CI/CD 구축](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-2.-%EB%B0%B1%EC%97%94%EB%93%9C-CI-CD-%EA%B5%AC%EC%B6%95)
 - [[INFRA 3] 백엔드 DB 연결](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-3.-Backend%EC%99%80-DB-%EC%97%B0%EA%B2%B0)
+- [[Trouble Shooting] 일관된 테스트 격리 적용하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/일관된-테스트-격리-적용하기)
 
 ## 📝 회의록
 

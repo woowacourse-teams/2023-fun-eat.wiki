@@ -15,7 +15,7 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 ## 1. 초기 코드
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/cd058953-43d1-4bb7-9e4c-5fce4ab2419c" width="50%" height="50%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/cd058953-43d1-4bb7-9e4c-5fce4ab2419c" width="75%" height="75%" />
 </p>
 
 펀잇 팀의 @Transactional 컨벤션은 클래스단에 readOnly=True로 설정하는 것입니다.

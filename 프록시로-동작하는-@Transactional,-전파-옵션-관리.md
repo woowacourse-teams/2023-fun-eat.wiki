@@ -15,7 +15,7 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 ## 1. 초기 코드
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/cd058953-43d1-4bb7-9e4c-5fce4ab2419c" width="80%" height="80%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/cd058953-43d1-4bb7-9e4c-5fce4ab2419c" width="50%" height="50%" />
 </p>
 
 펀잇 팀의 @Transactional 컨벤션은 클래스단에 readOnly=True로 설정하는 것입니다.
@@ -57,7 +57,7 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 ---
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/ef46e1ce-e5f4-43ed-9dc3-aa7e26faa87e" width="80%" height="80%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/ef46e1ce-e5f4-43ed-9dc3-aa7e26faa87e" width="50%" height="50%" />
 </p>
 
 다음에는 자식 트랜잭션이 부모 트랜잭션에 포함된다면 전파 옵션을 통해 새로운 트랜잭션을 생성하면 되지 않을까?! 라는 생각이 들었습니다.
@@ -67,13 +67,13 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 하지만 이렇게 적용해도 `Connection is read-only. Queries leading to data modification are not allowed` 에러는 그대로 나타났습니다.
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/2ec4698f-eb1e-46b6-a545-d52ecbc666b0" width="30%" height="30%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/2ec4698f-eb1e-46b6-a545-d52ecbc666b0" width="50%" height="50%" />
 </p>
 
 원래 의도는 위 사진처럼 자식 트랜잭션과 부모 트랜잭션이 따로 따로 작동하도록 코드를 작성했지만, 실제로는 아직도 아래 그림처럼 동작한다는 것이죠
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/7df4033e-f5aa-41c6-9162-cf2507c15be2" width="30%" height="30%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/7df4033e-f5aa-41c6-9162-cf2507c15be2" width="50%" height="50%" />
 </p>
 
 그러면 제 코드가 잘못 됐다는 것이니 트랜잭션 문서를 다시 읽어보기 시작했습니다.
@@ -86,7 +86,7 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 위에 있던 코드의 트랜잭션 작동 방식을 그림으로 그려보자면 아래와 같습니다.
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/3c101eb1-4439-4798-a585-0350d1dca0e0" width="40%" height="40%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/3c101eb1-4439-4798-a585-0350d1dca0e0" width="50%" height="50%" />
 </p>
 
 `findOrCreateMember` 메서드가 호출된다면 위와 같은 작업이 거치게 됩니다.
@@ -102,7 +102,7 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 ---
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/d99f1b00-6d7c-4af5-b62c-74aa64493d5e" width="80%" height="80%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/d99f1b00-6d7c-4af5-b62c-74aa64493d5e" width="50%" height="50%" />
 </p>
 
 그다음으로 수정해본 방법은 `save` 메서드를 `private` 접근 제어자로 변경한 뒤, `@Transactional`을 삭제하고, `findOrCreateMember`에 `@Transactional`을 진행하는 것입니다.
@@ -112,7 +112,7 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 그래서 의도 했던 동작 방식은 아래와 같았습니다.
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/315be547-5248-413e-b430-3bc62616f3ab" width="30%" height="30%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/315be547-5248-413e-b430-3bc62616f3ab" width="50%" height="50%" />
 </p>
 
 부모 트랜잭션은 읽기 전용 트랜잭션으로 진행하되, 자식 트랜잭션은 따로 돌아가는 것이죠
@@ -122,7 +122,7 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 아무리 해도 실제 상황은 아래 그림처럼 계속 부모 트랜잭션에 참여가 되었습니다.
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/a3b30025-6672-4e40-85ef-a0f4efac11b9" width="30%" height="30%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/a3b30025-6672-4e40-85ef-a0f4efac11b9" width="50%" height="50%" />
 </p>
 
 이때 전파 레벨에 대해 다시 생각해보았습니다. `@Transactional`의 Propagation Default 값은 `REQUIRED`인데, 제가 잘못된 지식을 가지고 있었습니다.
@@ -139,7 +139,7 @@ java.sql.SQLException: Connection is read-only. Queries leading to data modifica
 ---
 
 <p align="center">
-  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/a3b30025-6672-4e40-85ef-a0f4efac11b9" width="80%" height="80%" />
+  <img src="https://github.com/woowacourse-teams/2023-fun-eat/assets/79046106/a3b30025-6672-4e40-85ef-a0f4efac11b9" width="50%" height="50%" />
 </p>
 
 이제 성공적으로 의도한대로 코드를 만들었으니, 테스트 코드를 돌리고 PR을 올릴 일만 남았습니다.

@@ -26,6 +26,7 @@
 - [[INFRA 2] 백엔드 CI/CD 구축](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-2.-%EB%B0%B1%EC%97%94%EB%93%9C-CI-CD-%EA%B5%AC%EC%B6%95)
 - [[INFRA 3] 백엔드 DB 연결](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-3.-Backend%EC%99%80-DB-%EC%97%B0%EA%B2%B0)
 - [[INFRA 4] 깃허브 PR 라벨을 기준으로 젠킨스 빌드하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-4.-%EA%B9%83%ED%97%88%EB%B8%8C-PR-%EB%9D%BC%EB%B2%A8%EC%9D%84-%EA%B8%B0%EC%A4%80%EC%9C%BC%EB%A1%9C-%EC%A0%A0%ED%82%A8%EC%8A%A4-%EB%B9%8C%EB%93%9C%ED%95%98%EA%B8%B0)
+- [[LOG] 로그 세팅](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BLOG%5D-로그-세팅)
 - [[Trouble Shooting] 일관된 테스트 격리 적용하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/일관된-테스트-격리-적용하기)
 - [[Trouble Shooting] 프록시로 동작하는 @Transactional, 전파 옵션 관리](https://github.com/woowacourse-teams/2023-fun-eat/wiki/프록시로-동작하는-@Transactional,-전파-옵션-관리)
 

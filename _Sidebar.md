@@ -18,6 +18,7 @@
 - [[INFRA] 프론트엔드 CI/CD 구축](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5BINFRA%5D-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-CI-CD-%EA%B5%AC%EC%B6%95)
 - [[기술 검토] 리액트 쿼리 도입 이유](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EB%8F%84%EC%9E%85-%EC%9D%B4%EC%9C%A0)
 - [🌏 브라우저 지원 범위](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%8C%8F-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84)
+- [🧪 프론트엔드 테스트 전략](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%A7%AA-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
 
 ## 🔒 백엔드
 - [📚 백엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/📚-백엔드-개발-문서)

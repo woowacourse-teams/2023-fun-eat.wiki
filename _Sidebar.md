@@ -41,6 +41,7 @@
 - [[2023‐08‐01] 3차 정기 회의](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B2023%E2%80%9008%E2%80%9001%5D-3차-정기-회의)
 - [[2023‐08‐08] 4차 정기 회의](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B2023%E2%80%9008%E2%80%9008%5D-4%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)
 - [[2023‐08‐16] 5차 정기 회의](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B2023%E2%80%9008%E2%80%9016%5D-5%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)
+- [[2023-08-31] 6차 정기 회의](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B2023%E2%80%9008%E2%80%9031%5D-6%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)
 - [[2023-09-05] 7차 정기 회의](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B2023%E2%80%9009%E2%80%9005%5D-7차-정기-회의)
 
 ## 🤩 데모데이

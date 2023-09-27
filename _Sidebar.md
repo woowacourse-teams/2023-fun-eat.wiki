@@ -21,6 +21,7 @@
 - [[기술 검토] 리액트 쿼리 도입 이유](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EB%8F%84%EC%9E%85-%EC%9D%B4%EC%9C%A0)
 - [[기술] 로그인 기능 도입기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - [🐛 S3 배포 캐싱 오류](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%90%9B-S3-%EB%B0%B0%ED%8F%AC-%EC%BA%90%EC%8B%B1-%EC%98%A4%EB%A5%98)
+- [이미지를 위한 S3와 Cloudfront 설정하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A5%BC-%EC%9C%84%ED%95%9C-S3%EC%99%80-Cloudfront-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ## 🔒 백엔드
 - [📚 백엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/📚-백엔드-개발-문서)

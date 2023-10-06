@@ -23,6 +23,7 @@
 - [🐛 S3 배포 캐싱 오류](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%90%9B-S3-%EB%B0%B0%ED%8F%AC-%EC%BA%90%EC%8B%B1-%EC%98%A4%EB%A5%98)
 - [이미지를 위한 S3와 Cloudfront 설정하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A5%BC-%EC%9C%84%ED%95%9C-S3%EC%99%80-Cloudfront-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 - [📓 성능리포트 ‐ 펀잇 서비스 최적화하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%F0%9F%93%93-%EC%84%B1%EB%8A%A5%EB%A6%AC%ED%8F%AC%ED%8A%B8-%E2%80%90-%ED%8E%80%EC%9E%87-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0)
+- [펀잇 SEO 개선하기](https://github.com/woowacourse-teams/2023-fun-eat/wiki/%ED%8E%80%EC%9E%87-SEO-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 
 ## 🔒 백엔드
 - [📚 백엔드 개발 문서](https://github.com/woowacourse-teams/2023-fun-eat/wiki/📚-백엔드-개발-문서)
